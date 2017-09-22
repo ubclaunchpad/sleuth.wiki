@@ -7,4 +7,4 @@ Results sorted by cards:
     * **UBC card** for UBC domains
     * Miscellaneous results underneath
 * On specific search types:
-    * *Staff card* for name-like searches
+    * **Staff card** for name-like searches
