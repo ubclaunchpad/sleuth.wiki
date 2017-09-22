@@ -8,3 +8,4 @@ Results sorted by cards:
     * Miscellaneous results underneath
 * On specific search types:
     * **Staff card** for name-like searches, showing professor overviews etc.
+    * **Club card** for interest searches
