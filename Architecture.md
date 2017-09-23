@@ -1,5 +1,5 @@
 # Containerization
-Sleuth is composed to three essential Docker containers:
+Sleuth is composed of three essential Docker containers:
 
 ## Web
 The `web` container holds the all our code, and is where the Sleuth Django backend and crawler will run. When this container is running and you Django server has been started you should be able to access the Django admin page at `localhost:8000/admin`.
