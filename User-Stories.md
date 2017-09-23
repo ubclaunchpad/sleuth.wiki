@@ -1,6 +1,6 @@
 A basic outline of what a user should be able to do on the web app:
 
-## Search any input and be presented with nicely organized results related to UBC
+#### Search any input and be presented with nicely organized results related to UBC
 
 #### Possible Search Result Cards:
 * **Class overviews card** on all searches that return any class results, expand for more details and relevant links
