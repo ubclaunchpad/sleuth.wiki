@@ -1,3 +1,5 @@
+A basic outline of what a user should be able to do on the web app:
+
 ### Search any input and be presented with nicely organized results related to UBC
 
 Results sorted by cards:
