@@ -1,6 +1,17 @@
 ## Search functionality
 
+#### `GET /recent/`
+Returns recent searches & results
+* Parameters:
+    + q - a string no longer than 512 characters
+
+#### `GET /autocomp/`
+Returns possible related queries given query (autocomplete)
+* Parameters:
+    + q - a string no longer than 512 characters
+
 #### `GET /search/`
+* General search for UBC related topic
 * Parameters:
     + q - a string no longer than 512 characters
     + sort - relevance, hot, top, new
@@ -12,7 +23,7 @@
 * Parameters:
     + [category] 
 	    - all - returns results grouped by several category cards
-	    - academics, news, ubc, clubs, campuslife - returns results grouped by subcategory cards
+	    - academics, news, ubc, clubs, campus - returns results grouped by subcategory cards
     + q - a string no longer than 512 characters
     + sort - relevance, hot, top, new 
 
@@ -20,12 +31,22 @@
 * Search UBC related topic
 * Parameters:
     + [subcategory]
-	    - e.g. category: campuslife
-		- subcategory: food
-	    - e.g. category: courses
-		- subcategory: professors
-		- subcategory: courses
-
+	    - e.g. category: `campus`
+		- subcategory: `residence` - housing & resident specific events info
+		- subcategory: `life` - campus events
+		- subcategory: `food` - food on campus
+	    - e.g. category: `academics`
+		- subcategory: `profs`
+		- subcategory: `courses`
+	    - e.g. category: `news` - news regarding ubc
+		- subcategory: `post` - news posts
+		- subcategory: `events` - events 
+	    - e.g. category: `ubc` - UBC domain specific searches
+		- subcategory: `apsc` - faculty specific websites
+		- subcategory: `admissions`
+	    - e.g. category: `clubs` 
+		- subcategory: `apsc`, `comm` - academically related clubs
+		- subcategory: `ams` - all ams clubs
     + q - a string no longer than 512 characters
     + sort - relevance, hot, top, new
     + cwl - boolean value (returns CWL restricted content - must also send authentication if true)
