@@ -1,15 +1,3 @@
-## User functionality
-#### `GET /api/v1/me`
-* Returns the identity of the user currently authenticated via OAuth.
-* For users who want CWL functionality, we would need to store their CWL credentials.
-
-#### `GET /api/v1/me/prefs`
-* Return the preference settings of the logged in user
-
-#### `PATCH /api/v1/me/prefs`
-* Posts changes to preference settings of the logged in user
-
-
 ## Search functionality
 
 #### `GET /search/`
