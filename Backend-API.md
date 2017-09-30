@@ -4,6 +4,7 @@
 Returns recent searches & results
 
 #### `GET /autocomp/`
+This might be implemented with WebSockets for better performance.
 Returns possible related queries given a query (autocomplete)
 * Parameters:
     + q - a search string no longer than 512 characters
@@ -14,7 +15,7 @@ Returns possible related queries given a query (autocomplete)
     + q - a search string no longer than 512 characters
     + sort - relevance, hot, top, new
 
-#### `GET /[category]/search`
+#### `GET /search/[category]/`
 * Search UBC related topic
 * Parameters:
     + [category] 
@@ -22,8 +23,3 @@ Returns possible related queries given a query (autocomplete)
 	    - academics, news, ubc, clubs, campus - returns results grouped by subcategory cards
     + q - a string no longer than 512 characters
     + sort - relevance, hot, top, new 
-
-## About functionality
-
-#### `POST /api/v1/suggestions`
-* Send suggestions to Sleuth
