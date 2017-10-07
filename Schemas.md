@@ -22,6 +22,7 @@ The following define what data flowing into the respective Solr cores will look 
 The following define what data flowing out of the Sleuth API will look like.
 
 ## Generic Page
+```javascript
 {
     "url": "http://www.ubc.ca/about", // ID from insertion
     "type": "genericPage",
@@ -33,3 +34,4 @@ The following define what data flowing out of the Sleuth API will look like.
         "blurb": "UBC is a great place."
     }
 }
+```
