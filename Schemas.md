@@ -9,7 +9,7 @@ The following define what data flowing into the respective Solr cores will look 
     "siteName": "UBC",
     "keywords": ["keyword1", "keyword2"],
     "data": {
-        "dateUpdated": "349857032985720387340587", // UTC timestamp
+        "dateUpdated": "%Y-%m-%d %H:%M:%S", // UTC timestamp
         "pageName": "About",
         "pageTitle": "About UBC",
         "content": "UBC is a great place..."
@@ -28,7 +28,7 @@ The following define what data flowing out of the Sleuth API will look like.
     "type": "genericPage",
     "siteName": "UBC",
     "data": {
-        "dateUpdated": "349857032985720387340587", // UTC timestamp
+        "dateUpdated": "%Y-%m-%d %H:%M:%S", // UTC timestamp
         "pageName": "About",
         "pageTitle": "About UBC",
         "blurb": "UBC is a great place."
