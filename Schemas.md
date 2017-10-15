@@ -8,12 +8,10 @@ The following define what data flowing into the respective Solr cores will look 
     "type": "genericPage",
     "siteName": "UBC",
     "keywords": ["keyword1", "keyword2"],
-    "data": {
-        "dateUpdated": "%Y-%m-%d %H:%M:%S", // UTC timestamp
-        "pageName": "About",
-        "pageTitle": "About UBC",
-        "content": "UBC is a great place..."
-    }
+    "updatedAT": "%Y-%m-%d %H:%M:%S", // UTC timestamp
+    "pageName": "About",
+    "pageTitle": "About UBC",
+    "content": "UBC is a great place..."
 }
 ```
 
