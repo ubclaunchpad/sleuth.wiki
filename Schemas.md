@@ -8,10 +8,23 @@ The following define what data flowing into the respective Solr cores will look 
     "type": "genericPage",
     "siteName": "UBC",
     "keywords": ["keyword1", "keyword2"],
-    "updatedAT": "%Y-%m-%d %H:%M:%S", // UTC timestamp
+    "updatedAt": "%Y-%m-%d %H:%M:%S", // UTC timestamp
     "pageName": "About",
     "pageTitle": "About UBC",
     "content": "UBC is a great place..."
+}
+```
+
+## Course Item
+```javascript
+{
+    "id": "https://courses.students.ubc.ca/cs/main?pname=subjarea&tname=subjareas&req=3&dept=ELEC&course=201",
+    "type": "courseItem",
+    "name": "ELEC 201 Circuit Analysis I",
+    "updatedAt": "%Y-%m-%d %H:%M:%S", // UTC timestamp
+    "description": "The fundamentals of analysis of lumped...",
+    "subjectId": "https://courses.students.ubc.ca/cs/main?pname=subjarea&tname=subjareas&req=1&dept=ELEC",
+    "subjectData": ["ELEC Electrical Engineering","Faculty of Applied Science"]
 }
 ```
 
@@ -31,5 +44,22 @@ The following define what data flowing out of the Sleuth API will look like.
         "pageTitle": "About UBC",
         "blurb": "UBC is a great place."
     }
+}
+```
+
+## Course Item
+```javascript
+{
+    "id": self.doc['id'],
+    "type": self.doc['type'],
+    "name": self.doc['name'],
+    "data": {
+        "updatedAt": self.doc['updatedAt'],
+        "description": self.doc['description'],
+        "subject": {
+            "subjectId": self.doc['subjectId'],
+            "subjectData": []
+        }
+     }
 }
 ```
