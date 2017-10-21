@@ -11,7 +11,9 @@ The following define what data flowing into the respective Solr cores will look 
     "updatedAt": "%Y-%m-%d %H:%M:%S", // UTC timestamp
     "pageName": "About",
     "pageTitle": "About UBC",
-    "content": "UBC is a great place..."
+    "content": "UBC is a great place...",
+    "description": "UBC is a descriptions", // not always present
+    "children": [link1, link2]
 }
 ```
 
