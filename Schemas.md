@@ -7,7 +7,6 @@ The following define what data flowing into the respective Solr cores will look 
     "id": "http://www.ubc.ca/about",
     "type": "genericPage",
     "siteName": "UBC",
-    "keywords": ["keyword1", "keyword2"],
     "updatedAt": "%Y-%m-%d %H:%M:%S", // UTC timestamp
     "pageName": "About",
     "content": "UBC is a great place...",
