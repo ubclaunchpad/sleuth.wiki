@@ -10,7 +10,6 @@ The following define what data flowing into the respective Solr cores will look 
     "keywords": ["keyword1", "keyword2"],
     "updatedAt": "%Y-%m-%d %H:%M:%S", // UTC timestamp
     "pageName": "About",
-    "pageTitle": "About UBC",
     "content": "UBC is a great place...",
     "description": "UBC is a descriptions", // not always present
     "children": [link1, link2]
@@ -43,7 +42,6 @@ The following define what data flowing out of the Sleuth API will look like.
     "data": {
         "dateUpdated": "%Y-%m-%d %H:%M:%S", // UTC timestamp
         "pageName": "About",
-        "pageTitle": "About UBC",
         "blurb": "UBC is a great place."
     }
 }
