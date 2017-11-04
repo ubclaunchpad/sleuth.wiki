@@ -1,6 +1,7 @@
 Our database and services can be accessed via our RESTful endpoints.
 
-## Search: `/api/search/`
+## `/api/search/`
+Accesses Sleuth's basic search functionality.
 #### Parameters
 - core: (optional) the name of the core, aka database, to search in. searches all cores by default
 - q: the term or phrase to search for
