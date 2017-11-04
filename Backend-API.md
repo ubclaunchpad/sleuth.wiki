@@ -46,6 +46,7 @@ This will search the `genericPage` database for the word "hello" and return `id`
             "response": { ... },
             "highlighting": { ... }
         }
-    ]
+    ],
+    "request": { <data about your original request> }
 }
 ```
