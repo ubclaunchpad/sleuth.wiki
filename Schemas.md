@@ -1,5 +1,6 @@
 # Inserting into Solr
 The following define what data flowing into the respective Solr cores will look like.
+This page is usually up to date, but see [models](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/solr/models.py) for the most up-to-date schemas.
 
 ## Generic Page
 ```javascript
