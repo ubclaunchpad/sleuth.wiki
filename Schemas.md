@@ -7,9 +7,9 @@ This page is usually up to date, but see [models](https://github.com/ubclaunchpa
 {
     "id": "http://www.ubc.ca/about",
     "type": "genericPage",
-    "name": "UBC",
+    "name": "About",
     "updatedAt": "%Y-%m-%d %H:%M:%S", // UTC timestamp
-    "pageName": "About",
+    "siteName": "UBC",
     "content": "UBC is a great place...",
     "description": "UBC is a descriptions", // not always present
     "children": [link1, link2]
