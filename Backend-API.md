@@ -14,3 +14,36 @@ Accesses Sleuth's basic search functionality.
 http:// ... /api/search/?q=hello&core=genericPage&return=children
 ```
 This will search the `genericPage` database for the word "hello" and return `id`, `updatedAt`, `name`, `description`, and `children`.
+
+#### Example Response
+```
+[
+    {
+        "type": <core name>,
+        "response": {
+            "numFound": <number of results found for query>,
+            "start": <index of first result (paging option)>,
+            "docs": [
+                {
+                    <document format depends on core>
+                }, {
+                    <see sleuth_backend.solr.models for core schemas>
+                }
+            ]
+        },
+        "highlighting": {
+            "<id of first document>": {
+                "content": ['this is the hilighted portion of the first result']
+            },
+            "<id of second document>": {
+                "content" ['this is the hilighted portion of the second result']
+            }
+        }
+    },
+    {
+        "type": <other core name>,
+        "response": { ... },
+        "highlighting": { ... }
+    }
+]
+```
