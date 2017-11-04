@@ -9,6 +9,7 @@ Accesses Sleuth's basic search functionality.
 - `start`: the index of the first result to return
 - `rows`: the number of results to return starting from the start index
 - `return`: (optional) the desired return fields. see [sleuth_backend.solr.models](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/solr/models.py) to see what data points are available for access - returns `id`, `updatedAt`, `name`, `description` by default.
+- `state`: (optional) a string to return in the response
 #### Example Usage
 ```
 http:// ... /api/search/?q=hello&core=genericPage&return=children
@@ -47,6 +48,6 @@ This will search the `genericPage` database for the word "hello" and return `id`
             "highlighting": { ... }
         }
     ],
-    "request": { <data about your original request> }
+    "request": { <data about your original request, state will be here too> }
 }
 ```
