@@ -1,4 +1,4 @@
-Our database and services can be accessed via our RESTful endpoints.
+Our database and services can be accessed via our API endpoints.
 * [Search](https://github.com/ubclaunchpad/sleuth/wiki/Backend-API#apisearch)
 
 
