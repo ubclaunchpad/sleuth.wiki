@@ -1,4 +1,6 @@
 Our database and services can be accessed via our RESTful endpoints.
+* [Search](https://github.com/ubclaunchpad/sleuth/wiki/Backend-API#apisearch)
+
 
 # `/api/search/`
 Accesses Sleuth's basic search functionality.
