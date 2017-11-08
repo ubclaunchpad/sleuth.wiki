@@ -10,7 +10,7 @@ Accesses Sleuth's basic search functionality.
 - `sort`: see Solr docs for sort syntax
 - `start`: the index of the first result to return
 - `rows`: the number of results to return starting from the start index
-- `return`: (optional) the desired return fields. see [sleuth_backend.solr.models](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/solr/models.py) to see what data points are available for access - returns `id`, `updatedAt`, `name`, `description` by default.
+- `return`: (optional) the desired return fields. see [sleuth_backend.solr.models](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/solr/models.py) to see what data points are available for access - returns `id`, `updatedAt`, `name`, `description` by default. Note that `description` is nullable.
 - `state`: (optional) a string to return in the response
 #### Example Usage
 ```
