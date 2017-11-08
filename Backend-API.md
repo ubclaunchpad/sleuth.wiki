@@ -3,7 +3,7 @@ Our database and services can be accessed via our API endpoints.
 
 
 # `/api/search/`
-Accesses Sleuth's basic search functionality.
+Accesses Sleuth's basic search functionality. ([source](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/views/views.py#L26))
 #### Parameters
 - `core`: (optional) the name of the core, aka database, to search in - searches all cores by default
 - `q`: the term or phrase to search for
