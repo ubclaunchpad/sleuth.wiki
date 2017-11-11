@@ -1,6 +1,6 @@
 Our database and services can be accessed via our API endpoints.
 * [Search](https://github.com/ubclaunchpad/sleuth/wiki/Backend-API#apisearch)
-* [Get Document]()
+* [Get Document](https://github.com/ubclaunchpad/sleuth/wiki/Backend-API#apigetdocument)
 
 
 # `/api/search/`
@@ -17,7 +17,7 @@ Accesses Sleuth's basic search functionality. ([source](https://github.com/ubcla
 ```
 http:// ... /api/search/?q=hello&type=genericPage&return=children
 ```
-This will search the `genericPage` database for the word "hello" and return `id`, `updatedAt`, `name`, `description`, and `children`.
+This will search the `genericPage` database for the word "hello" and return `id`, `updatedAt`, `name`, `description`, and `children`. Note that despite being a default field, `description` is nullable.
 
 #### Example Response
 ```
