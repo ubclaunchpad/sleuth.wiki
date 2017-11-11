@@ -1,6 +1,6 @@
 Our database and services can be accessed via our API endpoints.
 * [Search](https://github.com/ubclaunchpad/sleuth/wiki/Backend-API#apisearch)
-* [Get Document](https://github.com/ubclaunchpad/sleuth/wiki/Backend-API#apigetdocument)
+* [Get a document by ID](https://github.com/ubclaunchpad/sleuth/wiki/Backend-API#apigetdocument)
 
 
 # `/api/search/`
