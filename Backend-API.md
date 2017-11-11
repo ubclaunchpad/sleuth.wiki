@@ -1,20 +1,21 @@
 Our database and services can be accessed via our API endpoints.
 * [Search](https://github.com/ubclaunchpad/sleuth/wiki/Backend-API#apisearch)
+* [Get Document]()
 
 
 # `/api/search/`
-Accesses Sleuth's basic search functionality. ([source](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/views/views.py#L26))
+Accesses Sleuth's basic search functionality. ([source](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/views/views.py))
 #### Parameters
-- `core`: (optional) the name of the core, aka database, to search in - searches all cores by default
 - `q`: the term or phrase to search for
-- `sort`: see Solr docs for sort syntax
-- `start`: the index of the first result to return
-- `rows`: the number of results to return starting from the start index
+- `type`: (optional) the name of the datatype, aka core, to search in - searches all types by default
+- `sort`: (optional) see Solr docs for sort syntax
+- `start`: (optional) the index of the first result to return
+- `rows`: (optional) the number of results to return starting from the start index
 - `return`: (optional) the desired return fields. see [sleuth_backend.solr.models](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/solr/models.py) to see what data points are available for access - returns `id`, `updatedAt`, `name`, `description` by default. Note that `description` is nullable.
 - `state`: (optional) a string to return in the response
 #### Example Usage
 ```
-http:// ... /api/search/?q=hello&core=genericPage&return=children
+http:// ... /api/search/?q=hello&type=genericPage&return=children
 ```
 This will search the `genericPage` database for the word "hello" and return `id`, `updatedAt`, `name`, `description`, and `children`.
 
@@ -51,5 +52,31 @@ This will search the `genericPage` database for the word "hello" and return `id`
         }
     ],
     "request": { <data about your original request, state will be here too> }
+}
+```
+
+
+# `api/getdocument/`
+Retrieve a single document from Sleuth's database by ID (a document's url). ([source](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/views/views.py))
+#### Parameters
+- `id`: the id to search for and retrieve
+- `type`: (optional) the name of the core to look for the ID in - all cores by default
+- `return`: (optional) the desired return fields - see [sleuth_backend.solr.models](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/solr/models.py)
+- `state`: (optional) any string to be returned in response
+
+#### Example Usage
+```
+http://localhost:8000/api/getdocument/?id=https://www.ubc.ca/
+```
+This will search all data types for the id "`https://www.ubc.ca/`" and return `id`, `updatedAt`, `name`, and `description`
+
+#### Example Response
+```
+{
+    "data": {
+        "type": <core name>,
+        "doc": { <document format depends on core> }
+    },
+    "request": { <data about your original request> }
 }
 ```
