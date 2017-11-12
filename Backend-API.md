@@ -15,7 +15,7 @@ Accesses Sleuth's basic search functionality. ([source](https://github.com/ubcla
 - `state`: (optional) a string to return in the response
 #### Example Usage
 ```
-http:// ... /api/search/?q=hello&type=genericPage&return=children
+http:// ... /api/search/?q=hello&type=genericPage&return=links
 ```
 This will search the `genericPage` database for the word "hello" and return `id`, `updatedAt`, `name`, `description`, and `children`. Note that despite being a default field, `description` is nullable.
 
