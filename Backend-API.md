@@ -56,7 +56,7 @@ This will search the `genericPage` database for the word "hello" and return `id`
 ```
 
 
-# `api/getdocument/`
+# `/api/getdocument/`
 Retrieve a single document from Sleuth's database by ID (a document's url). ([source](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/views/views.py))
 #### Parameters
 - `id`: the id to search for and retrieve
