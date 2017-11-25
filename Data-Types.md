@@ -1,0 +1,1 @@
+See [here](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/solr/models.py)
