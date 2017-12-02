@@ -7,7 +7,7 @@ Our database and services can be accessed via our API endpoints.
 Accesses Sleuth's basic search functionality. ([source](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/views/views.py))
 #### Parameters
 - `q`: the term or phrase to search for
-- `type`: (optional) the name of the datatype, aka core, to search in - searches all types by default
+- `type`: (optional) the name of the datatype, aka core, to search in - searches all types by default. Multiple cores can be requested at once
 - `sort`: (optional) see Solr docs for sort syntax
 - `start`: (optional) the index of the first result to return
 - `rows`: (optional) the number of results to return starting from the start index
@@ -60,7 +60,7 @@ This will search the `genericPage` database for the word "hello" and return `id`
 Retrieve a single document from Sleuth's database by ID (a document's url). ([source](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/views/views.py))
 #### Parameters
 - `id`: the id to search for and retrieve
-- `type`: (optional) the name of the core to look for the ID in - all cores by default
+- `type`: (optional) the name of the core to look for the ID in - all cores by default. Multiple cores can be requested at once
 - `return`: (optional) the desired return fields - see [sleuth_backend.solr.models](https://github.com/ubclaunchpad/sleuth/blob/master/sleuth_backend/solr/models.py)
 - `state`: (optional) any string to be returned in response
 
